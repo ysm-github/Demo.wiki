@@ -1,1 +1,1 @@
-[深讯数据](http://www.sxit.com.cn)).
+[深讯数据](http://www.sxit.com.cn)
